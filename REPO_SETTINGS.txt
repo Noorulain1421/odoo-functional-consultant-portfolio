@@ -1,0 +1,12 @@
+GITHUB REPOSITORY SETTINGS (do not upload this file)
+
+1. Repository name : odoo-functional-consultant-portfolio
+2. Visibility      : Public
+3. Do NOT tick "Add a README" (the folder already has one)
+4. Upload the CONTENTS of the folder "odoo-functional-consultant-portfolio" (README.md, docs, screenshots...).
+   GitHub web upload takes 100 files at a time, so upload in batches.
+5. Description (319 characters), paste in About > gear icon:
+Odoo 19 functional consultant portfolio of Noor Ul Ain, an HCM/HRMS consultant with 1.4 years of experience. Includes my CV, certifications and four documented end-to-end implementations (CRM, Sales & Inventory, Accounting and HR), each with fit-gap analysis, configuration, data import, UAT test cases and screenshots.
+6. Topics: odoo, odoo-19, erp, functional-consultant, portfolio, hrms, crm, accounting, inventory
+7. Website: https://www.linkedin.com/in/noorulainlhr1
+8. Open README.md > pencil icon > replace every YOUR-GITHUB-USERNAME with your GitHub username.
